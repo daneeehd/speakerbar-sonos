@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speakerbar: your Sonos speakers, in the Mac menu bar</title>
+<meta name="description" content="Speakerbar puts play, volume, rooms and announcements for your Sonos speakers one click away in the Mac menu bar. Local, fast, no account.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+:root{--ink:#16181d;--body:#4a4f5a;--muted:#6b6f78;--paper:#f6f5f2;--card:#fbfaf7;--line:#e0ddd5;--blue:#2457d6}
+@media (prefers-color-scheme:dark){:root{--ink:#f2f1ee;--body:#c3c7cf;--muted:#9aa0aa;--paper:#15171c;--card:#1d2026;--line:#2c3038;--blue:#8fb0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:10px;padding:22px 0}
+header img{width:32px;height:32px}
+header b{font-size:17px}
+header nav{margin-left:auto;display:flex;gap:22px;font-size:15px}
+header nav a{color:var(--body);text-decoration:none}
+.hero{text-align:center;padding:56px 0 24px}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.05;letter-spacing:-.02em;margin:0 0 18px}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--body);max-width:640px;margin:0 auto 30px}
+.buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;font-size:16px}
+.primary{background:var(--blue);color:#fff}
+@media (prefers-color-scheme:dark){.primary{color:#15171c}}
+.secondary{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.small{font-size:14px;color:var(--muted);margin-top:14px}
+.shot{display:block;width:100%;max-width:820px;margin:40px auto 0;border-radius:18px;box-shadow:0 20px 60px rgba(20,24,40,.18)}
+section{padding:72px 0 0}
+h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.01em;margin:0 0 28px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--body);font-size:16px}
+.price{max-width:460px;margin:0 auto;text-align:center}
+.price .amount{font-size:56px;font-weight:700;letter-spacing:-.02em;line-height:1}
+.price ul{list-style:none;padding:0;margin:18px 0 24px;color:var(--body)}
+.price li{padding:4px 0}
+.faq{max-width:720px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{color:var(--body);margin:10px 0 0}
+@media (max-width:520px){header nav{display:none}}
+.price .small{margin-top:16px}
+footer{margin-top:80px;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="assets/icon.png" alt="">
+<b>Speakerbar</b>
+<nav><a href="#features">Features</a><a href="#price">Price</a><a href="#faq">Questions</a></nav>
+</header>
+
+<div class="hero">
+<h1>Your Sonos speakers,<br>one click from the menu bar.</h1>
+<p class="lede">Play, pause, change rooms and volume, and make announcements around the house, without opening an app. Fast, local, no account.</p>
+<div class="buttons">
+<a class="btn primary" href="Speakerbar.dmg">Download free trial</a>
+<a class="btn secondary" href="#price">Buy · $9.99</a>
+</div>
+<p class="small">For macOS 13 or later, with Sonos speakers on your home network.</p>
+<img class="shot" src="assets/menu.png" alt="The Speakerbar menu with the song playing, the volume, and the Announce tab with rooms ticked">
+</div>
+
+<section id="features">
+<h2>Everything you reach for, nothing you don’t</h2>
+<div class="grid">
+<div class="card"><h3>Play and group</h3><p>Every room with its own slider. Group and ungroup with a tick. Save presets for the rooms you use together.</p></div>
+<div class="card"><h3>Announcements</h3><p>Type “Dinner is ready” or record your voice. It plays over the music, in step in every room you pick, then the music carries on.</p></div>
+<div class="card"><h3>Your keys, your speakers</h3><p>Media keys, Control Center, a shortcut to open the menu, and optionally the volume keys for Sonos instead of the Mac.</p></div>
+<div class="card"><h3>Free music built in</h3><p>Search thousands of internet radio stations, replay what you played recently, or play music files from your Mac.</p></div>
+<div class="card"><h3>Song in the menu bar</h3><p>See what’s playing at a glance. Long titles scroll gently. Scroll over the icon to change the volume.</p></div>
+<div class="card"><h3>Local and private</h3><p>Talks straight to your speakers on your own network. No Sonos login, no cloud, no tracking.</p></div>
+</div>
+</section>
+
+<section id="price">
+<h2>One price, no subscription</h2>
+<div class="card price">
+<div class="amount">$9.99</div>
+<ul>
+<li>Pay once, use it on up to 3 Macs</li>
+<li>Free updates for version 1</li>
+<li>Try everything free for 14 days</li>
+</ul>
+<div class="buttons"><a class="btn primary" href="Speakerbar.dmg">Download free trial</a></div>
+<p class="small">Buying opens soon. The trial works in full until then.</p>
+</div>
+</section>
+
+<section id="faq">
+<h2>Questions</h2>
+<div class="faq">
+<details><summary>Do I need a Sonos account?</summary><p>No. Speakerbar finds your speakers on your home network and talks to them directly.</p></details>
+<details><summary>Speakerbar can’t find my speakers or control them.</summary><p>Your Mac must be on the same network as the speakers. In the Sonos app, check Settings › System › Network › UPnP: it must be on for Speakerbar, and other apps like it, to control the speakers. When macOS asks about the local network, click Allow.</p></details>
+<details><summary>Does it work with Spotify, Apple Music and the rest?</summary><p>It controls whatever is playing: pause, skip, volume and rooms. To pick something new from those services, use their own apps; Speakerbar has buttons to open them.</p></details>
+<details><summary>What does Speakerbar send over the internet?</summary><p>Only checks for updates, and radio searches to radio-browser.info when you search. It collects nothing about you.</p></details>
+<details><summary>Is there a Windows version?</summary><p>Not yet.</p></details>
+</div>
+</section>
+
+<footer>
+Speakerbar is an independent app and isn’t made by, endorsed by or affiliated with Sonos, Inc. Sonos is a trademark of Sonos, Inc.
+</footer>
+</div>
+</body>
+</html>
